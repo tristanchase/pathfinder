@@ -25,7 +25,7 @@ gives a list of choices. A chosen path will be copied to a file called
 ~/pf.out.
 
 Set an alias to change to that path, such as:
-  alias pfcd='cd $( pathfinder --show )'
+  alias pfcd='cd \$( pathfinder --show )'
 
 Options:
   -d, --debug		Enable debug mode
